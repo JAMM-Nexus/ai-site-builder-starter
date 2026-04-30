@@ -15,19 +15,17 @@ Click **Fork** (top right) → create your private copy.
 4. Claude will read `CLAUDE.md` and introduce itself in your language
 
 ### Step 3 — Configure credentials
-Copy `.env.example` to `.env` and fill in your credentials:
 
-```bash
-cp .env.example .env
-```
+> ⚠️ **Make your repository Private first!**  
+> GitHub → Settings → Danger Zone → Change visibility → Private
 
-Required credentials:
+Open `.env` in your repository and fill in your credentials:
+
 | Variable | Where to get it |
 |----------|----------------|
-| `CLOUDFLARE_API_TOKEN` | [dash.cloudflare.com](https://dash.cloudflare.com) → My Profile → API Tokens |
-| `CLOUDFLARE_ACCOUNT_ID` | CF Dashboard → right sidebar → Account ID |
-| `CF_PAGES_PROJECT_NAME` | Your CF Pages project name |
-| `NAMECHEAP_API_KEY` | [namecheap.com](https://namecheap.com) → Profile → Tools → Namecheap API |
+| `CLOUDFLARE_API_TOKEN` | [dash.cloudflare.com](https://dash.cloudflare.com) → account icon → Profile → API Tokens |
+| `CLOUDFLARE_ACCOUNT_ID` | CF Dashboard → account icon → Copy account ID |
+| `NAMECHEAP_API_KEY` | [namecheap.com](https://namecheap.com) → Profile → Tools → API Access |
 | `NAMECHEAP_USERNAME` | Your Namecheap username |
 | `NAMECHEAP_IP` | Your public IP ([whatismyip.com](https://whatismyip.com)) — must be whitelisted in Namecheap |
 | `DOMAIN` | Your domain, e.g. `mysite.com` |
@@ -87,8 +85,7 @@ Live site on your-domain.com ✅
 ```
 ai-site-builder-starter/
 ├── CLAUDE.md              ← AI instructions (don't edit)
-├── .env.example           ← Credential template
-├── .env                   ← Your credentials (never commit!)
+├── .env                   ← Your credentials (repo must be private!)
 ├── scripts/
 │   ├── deploy.py          ← Cloudflare Pages deploy
 │   ├── setup_domain.py    ← Domain configuration

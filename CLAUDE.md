@@ -29,11 +29,15 @@ Required environment variables:
 ```
 CLOUDFLARE_API_TOKEN      — CF API token with Pages:Edit permission
 CLOUDFLARE_ACCOUNT_ID     — CF Account ID (from CF dashboard)
-CF_PAGES_PROJECT_NAME     — CF Pages project name (e.g. "my-site")
 NAMECHEAP_API_KEY         — Namecheap API key
 NAMECHEAP_USERNAME        — Namecheap username
 NAMECHEAP_IP              — Your public IP (whitelisted in Namecheap)
 DOMAIN                    — Your domain (e.g. "mysite.com")
+```
+
+Auto-managed (written by Claude, not set by user):
+```
+CF_PAGES_PROJECT_NAME     — derived from /new-site description, saved to .env automatically
 ```
 
 ---
@@ -84,10 +88,11 @@ On first run: copy from `site-template/` into `site/` as starting point.
 2. If user provided reference URL — analyze it for layout/style inspiration
 3. If user uploaded reference images — use them for visual direction
 4. Ask clarifying questions only if description is genuinely ambiguous (max 2 questions)
-5. Create `site/index.html` — mobile-first, semantic HTML5
-6. Create `site/assets/style.css` — modern CSS, no frameworks needed
-7. Create `site/_headers` (copy from `site-template/_headers`)
-8. Report what was built, offer to deploy
+5. **Auto-generate project name** from description → slugify (lowercase, hyphens, max 30 chars). Examples: "coffee shop" → `coffee-shop`, "my portfolio" → `my-portfolio`, "agency site" → `agency-site`. Write to `.env`: `CF_PAGES_PROJECT_NAME=<slug>`. Inform user: "Your site will be at: `slug.pages.dev`"
+6. Create `site/index.html` — mobile-first, semantic HTML5
+7. Create `site/assets/style.css` — modern CSS, no frameworks needed
+8. Create `site/_headers` (copy from `site-template/_headers`)
+9. Report what was built, offer to deploy
 
 **HTML/CSS quality standards:**
 - Mobile-first (works perfectly on 320px screens)
