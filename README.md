@@ -1,17 +1,17 @@
 # AI Site Builder — Starter Kit
 
 > Build any website in minutes using Claude AI.  
-> Course: [AI Site Builder Mini-Course](https://ai-site.pro)
+> Course: [AI Site Builder Mini-Course](https://create-your-ai.site)
 
 ## Quick Start (5 steps)
 
-### Step 1 — Fork this repository
-Click **Fork** (top right) → create your private copy.
+### Step 1 — Import this repository as Private
+Go to [github.com/new/import](https://github.com/new/import), paste `https://github.com/JAMM-Nexus/ai-site-builder-starter`, set visibility to **Private**, click **Begin import**.
 
 ### Step 2 — Connect to Claude Code Web
 1. Go to [claude.ai/code](https://claude.ai/code)
 2. Connect your GitHub account
-3. Select your forked repository
+3. Select your imported repository
 4. Claude will read `CLAUDE.md` and introduce itself in your language
 
 ### Step 3 — Configure credentials
@@ -118,7 +118,7 @@ Claude detects your language automatically from your first message:
 ## Course
 
 This Starter Kit is part of the **AI Site Builder** course.  
-Full step-by-step instructions: [ai-site.pro](https://ai-site.pro)
+Full step-by-step instructions: [create-your-ai.site](https://create-your-ai.site)
 
 ---
 
